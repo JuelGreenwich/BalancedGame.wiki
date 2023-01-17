@@ -1,3 +1,5 @@
 Welcome to the BalancedGame wiki!
 
-Group Specialism:
+Stability
+
+Group Specialisms:
