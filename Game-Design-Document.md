@@ -1,1 +1,0 @@
-[Game Design Document](https://docs.google.com/document/d/1029x-EjzuyX6oPnAEai0-QhzKJQyiTMi-N9hhaD8FhY/edit)
