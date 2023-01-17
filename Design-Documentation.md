@@ -1,2 +1,4 @@
-[Uploading Concept Art.pdf…](Concept Art)
+
+[Concept Art.pdf](Concept Art)
+
 [Storyboard.pdf](Storyboard)
