@@ -1,4 +1,4 @@
-Role/Specialism: Pathfinding
+#Louis Hamilton: Pathfinding
 
 I will be in charge of creating animal movement for the AI using Pathfinding.
 
@@ -7,5 +7,4 @@ This will be used to create a system where the AI will scan the map and see whic
 This method is similar to how animals behave in real life because they use scent to track down their food source or prey location and will move to that location by the scent they have tracked.
 
 I will also be choosing animal sounds for the herbivores and carnivores to add life to the AI as well as potentially adding music to the game. 
-
 
