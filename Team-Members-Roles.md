@@ -1,4 +1,4 @@
-#Louis Hamilton: Pathfinding
+# Louis Hamilton: Pathfinding
 
 I will be in charge of creating animal movement for the AI using Pathfinding.
 
