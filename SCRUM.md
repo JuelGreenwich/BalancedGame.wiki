@@ -10,8 +10,8 @@ Everyone filled in their specialisms in GDD.
 ## Completed Tasks
 - Confirmed core gameplay loop
 - MoSCoW created
-- 
-Sprint 3 Tasks, Completed by 07/02/23:
+
+## Sprint 3 Tasks, Completed by 07/02/23:
 - Ilmars - fox and rabbit AI
 - Juel - Procedurally generate an island
 - Louis - Researching A* algorithm and a plan of how to integrate it into unity
